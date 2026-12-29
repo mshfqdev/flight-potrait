@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+# Home directory & VM files (excluded from git)
+.android/
+.config/
+.gemini/
+.gradle/
+.local/
+.bash_logout
+.bashrc
+.gitconfig
+.profile
+upload/
